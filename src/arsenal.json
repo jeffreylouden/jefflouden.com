@@ -173,20 +173,20 @@
       "competition": "Premier League"
     },
     {
-      "kickoff": "2027-02-06T15:00:00Z",
+      "kickoff": "2027-02-07T16:30:00Z",
       "opponent": "Liverpool",
       "home": true,
       "competition": "Premier League"
     },
     {
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-11T20:00:00Z",
       "opponent": "Ipswich",
       "home": false,
       "competition": "Premier League"
     },
-    { "kickoff": "2027-02-20T15:00:00Z", "opponent": "Fulham", "home": true, "competition": "Premier League" },
+    { "kickoff": "2027-02-20T12:30:00Z", "opponent": "Fulham", "home": true, "competition": "Premier League" },
     {
-      "kickoff": "2027-02-27T15:00:00Z",
+      "kickoff": "2027-02-28T16:30:00Z",
       "opponent": "Manchester United",
       "home": false,
       "competition": "Premier League"
